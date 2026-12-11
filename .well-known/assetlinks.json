@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.edzdriod.e30si",
+        "sha256_cert_fingerprints": ["C9:3E:7F:F3:04:F3:56:55:E9:1B:64:BA:B8:67:04:3A:DC:F7:CF:4E:9A:87:6B:EB:61:2B:2A:16:90:41:73:09"]
+      }
+    }]
